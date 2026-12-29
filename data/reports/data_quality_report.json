@@ -1,0 +1,182 @@
+{
+  "generated_at": "2026-12-09T15:14:43.192784+00:00",
+  "source_file": "base_finale.csv",
+  "backup_file": "data\\raw\\base_finale_backup.csv",
+  "cleaned_sqlite": "base_final_clean.sqlite",
+  "cleaned_csv": "data\\processed\\base_final_clean.csv",
+  "original_record_count": 125187,
+  "original_column_count": 60,
+  "cleaned_record_count": 125187,
+  "rejected_record_count": 0,
+  "duplicate_count": 0,
+  "entity_counts": {
+    "accidents": 54402,
+    "vehicles": 92654,
+    "road_users": 125187,
+    "departments": 107,
+    "cities": 11285,
+    "cities_matched_official_insee": 11264
+  },
+  "temporal_coverage": {
+    "years": [
+      2024
+    ],
+    "min_date": "2024-01-01",
+    "max_date": "2024-12-31",
+    "hours_present": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "coordinate_audit": {
+    "valid_coordinates_accidents": 54399,
+    "repaired_swapped_accidents": 9,
+    "invalid_unrecoverable_accidents": 3
+  },
+  "missing_values_before": {
+    "place": 3,
+    "sexe": 2395,
+    "an_nais": 2579,
+    "trajet": 2626,
+    "secu1": 2103,
+    "secu2": 53813,
+    "secu3": 113133,
+    "locp": 61771,
+    "actp": 61726,
+    "etatp": 114932,
+    "senc": 83,
+    "catv": 1,
+    "obs": 35,
+    "obsm": 35,
+    "choc": 56,
+    "manv": 31,
+    "motor": 240,
+    "occutc": 122980,
+    "col": 13,
+    "adr": 5679,
+    "voie": 15303,
+    "v1": 25697,
+    "v2": 112144,
+    "circ": 7801,
+    "nbv": 3816,
+    "vosp": 2730,
+    "prof": 19,
+    "pr": 38854,
+    "pr1": 39054,
+    "plan": 17,
+    "lartpc": 125104,
+    "larrout": 78997,
+    "surf": 12,
+    "infra": 1197,
+    "situ": 10,
+    "vma": 3420,
+    "age": 2585
+  },
+  "missing_values_after": {
+    "place": 3,
+    "sexe": 2395,
+    "an_nais": 2579,
+    "trajet": 2626,
+    "secu1": 2103,
+    "secu2": 53813,
+    "secu3": 113133,
+    "locp": 61771,
+    "actp": 61726,
+    "etatp": 114932,
+    "senc": 83,
+    "catv": 1,
+    "obs": 35,
+    "obsm": 35,
+    "choc": 56,
+    "manv": 31,
+    "motor": 240,
+    "occutc": 122980,
+    "col": 13,
+    "adr": 5679,
+    "lat": 5,
+    "long": 5,
+    "voie": 15303,
+    "v1": 25697,
+    "v2": 112144,
+    "circ": 7801,
+    "nbv": 3928,
+    "vosp": 2730,
+    "prof": 19,
+    "pr": 38854,
+    "pr1": 39054,
+    "plan": 17,
+    "lartpc": 125104,
+    "larrout": 78997,
+    "surf": 12,
+    "infra": 1197,
+    "situ": 10,
+    "vma": 3526,
+    "age": 2579
+  },
+  "cleaning_operations": [
+    {
+      "operation": "Exact duplicate row check & removal",
+      "records_affected": 0,
+      "detail": "Checked full-row duplicates across all 60 columns."
+    },
+    {
+      "operation": "Remove UTF-8 non-breaking spaces (\\xa0) from identifiers & PR markers",
+      "records_affected": 251656,
+      "detail": "id_usager: 125187, id_vehicule: 125187, pr: 108, pr1: 1174"
+    },
+    {
+      "operation": "Normalize French decimal commas (,) to float in lartpc & larrout",
+      "records_affected": 14053,
+      "detail": "lartpc: 21 values, larrout: 14032 values"
+    },
+    {
+      "operation": "Replace Excel token '#VALEURMULTI' in nbv with NULL",
+      "records_affected": 112,
+      "detail": "Preserved records without inventing lane counts."
+    },
+    {
+      "operation": "Nullify out-of-bounds speed limits (vma < 5 or vma > 130 km/h)",
+      "records_affected": 106,
+      "detail": "Values such as 1–4 or 300–900 km/h set to NULL rather than guessed."
+    },
+    {
+      "operation": "Recompute missing age from (an - an_nais) where an_nais is valid (0–115 yrs)",
+      "records_affected": 6,
+      "detail": "6 rows had an_nais without age (centenarians 1914–1923)."
+    },
+    {
+      "operation": "Validate and repair swapped/sign-flipped GPS coordinates using department GeoJSON bounds",
+      "records_affected": 29,
+      "detail": "Repaired 7 swapped-axis accidents + 2 swapped+sign accidents (24 user rows). Nullified 3 unrecoverable out-of-bounds accidents (5 user rows) with coord_valid=0."
+    }
+  ],
+  "quality_indicators": {
+    "record_retention_pct": 100.0,
+    "core_completeness_pct": 99.9999,
+    "overall_cell_completeness_pct": 87.1,
+    "coordinate_validity_pct": 99.9945,
+    "referential_integrity_pct": 100.0
+  }
+}

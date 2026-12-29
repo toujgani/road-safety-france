@@ -1,0 +1,2210 @@
+{
+  "Explore accident records, vehicles and people involved.": [
+    "Consultez les accidents, les véhicules et les personnes impliquées.",
+    "تصفّح الحوادث والمركبات والأشخاص المعنيين."
+  ],
+  "Compare local patterns by hour, day and road conditions.": [
+    "Comparez les tendances locales par heure, jour et état de la route.",
+    "قارن الأنماط المحلية حسب الساعة واليوم وحالة الطريق."
+  ],
+  "Explore accident density by location and time of day.": [
+    "Explorez la densité des accidents par lieu et par heure.",
+    "استكشف كثافة الحوادث حسب المكان والساعة."
+  ],
+  "Compare accident patterns across the day, week and year.": [
+    "Comparez les accidents selon l’heure, le jour et le mois.",
+    "قارن الحوادث حسب الساعة واليوم والشهر."
+  ],
+  "Download filtered accident records or review the data quality report.": [
+    "Personnalisez votre rapport à partir des filtres actifs.",
+    "خصّص التقرير حسب عوامل التصفية المحددة."
+  ],
+  "Replay historical accident records from 2024.": [
+    "Rejouez la chronologie des accidents de 2024.",
+    "استعرض تسلسل حوادث عام 2024."
+  ],
+  "Analytics": [
+    "Analyses",
+    "التحليلات"
+  ],
+  "Overview": [
+    "Vue d’ensemble",
+    "نظرة عامة"
+  ],
+  "Accident explorer": [
+    "Registre des accidents",
+    "سجل الحوادث"
+  ],
+  "Cities & departments": [
+    "Villes et départements",
+    "المدن والأقاليم"
+  ],
+  "Time analysis": [
+    "Analyse temporelle",
+    "التحليل الزمني"
+  ],
+  "Heatmap & GPS": [
+    "Carte thermique et GPS",
+    "الخريطة الحرارية وGPS"
+  ],
+  "Intelligence": [
+    "Modélisation",
+    "النمذجة"
+  ],
+  "Risk prediction": [
+    "Prévision du risque",
+    "توقّع المخاطر"
+  ],
+  "Simulation": [
+    "Simulation",
+    "المحاكاة"
+  ],
+  "Resources": [
+    "Ressources",
+    "الموارد"
+  ],
+  "Data management": [
+    "Gestion des données",
+    "إدارة البيانات"
+  ],
+  "Reports & exports": [
+    "Rapports et exports",
+    "التقارير والتصدير"
+  ],
+  "About": [
+    "À propos",
+    "حول المنصة"
+  ],
+  "Department": [
+    "Département",
+    "الإقليم"
+  ],
+  "Filters": [
+    "Filtres",
+    "عوامل التصفية"
+  ],
+  "Export": [
+    "Exporter",
+    "تصدير"
+  ],
+  "Reset all": [
+    "Tout réinitialiser",
+    "إعادة ضبط الكل"
+  ],
+  "Date range": [
+    "Période",
+    "الفترة"
+  ],
+  "Filter accidents": [
+    "Filtrer les accidents",
+    "تصفية الحوادث"
+  ],
+  "Close": [
+    "Fermer",
+    "إغلاق"
+  ],
+  "Start date": [
+    "Date de début",
+    "تاريخ البدء"
+  ],
+  "End date": [
+    "Date de fin",
+    "تاريخ الانتهاء"
+  ],
+  "All departments": [
+    "Tous les départements",
+    "جميع الأقاليم"
+  ],
+  "City": [
+    "Commune",
+    "البلدية"
+  ],
+  "Highest injury severity": [
+    "Gravité maximale des blessures",
+    "أقصى درجة للإصابة"
+  ],
+  "All severities": [
+    "Toutes gravités",
+    "كل درجات الخطورة"
+  ],
+  "Reset": [
+    "Réinitialiser",
+    "إعادة ضبط"
+  ],
+  "Apply dates": [
+    "Appliquer la période",
+    "تطبيق الفترة"
+  ],
+  "Apply filters": [
+    "Appliquer les filtres",
+    "تطبيق التصفية"
+  ],
+  "Road Safety": [
+    "Sécurité routière",
+    "السلامة المرورية"
+  ],
+  "France": [
+    "France",
+    "فرنسا"
+  ],
+  "Close menu": [
+    "Fermer le menu",
+    "إغلاق القائمة"
+  ],
+  "Main": [
+    "Navigation principale",
+    "التنقل الرئيسي"
+  ],
+  "Source · ONISR France": [
+    "Source · ONISR France",
+    "المصدر · ONISR فرنسا"
+  ],
+  "Open menu": [
+    "Ouvrir le menu",
+    "فتح القائمة"
+  ],
+  "Search by city or INSEE code": [
+    "Rechercher par ville ou code INSEE",
+    "البحث بالمدينة أو رمز INSEE"
+  ],
+  "Search city or INSEE code…": [
+    "Ville ou code INSEE…",
+    "المدينة أو رمز INSEE…"
+  ],
+  "Search unavailable": [
+    "Recherche indisponible",
+    "البحث غير متاح"
+  ],
+  "Searching…": [
+    "Recherche…",
+    "جارٍ البحث…"
+  ],
+  "No matching city found.": [
+    "Aucune commune trouvée.",
+    "لم يتم العثور على مدينة."
+  ],
+  "Heatmap": [
+    "Carte thermique",
+    "خريطة حرارية"
+  ],
+  "Offline": [
+    "Hors connexion",
+    "دون اتصال"
+  ],
+  "System online": [
+    "En ligne",
+    "متصل"
+  ],
+  "Connecting…": [
+    "Connexion…",
+    "جارٍ الاتصال…"
+  ],
+  "Light mode": [
+    "Mode clair",
+    "الوضع الفاتح"
+  ],
+  "Dark mode": [
+    "Mode sombre",
+    "الوضع الداكن"
+  ],
+  "System notifications": [
+    "Notifications système",
+    "إشعارات النظام"
+  ],
+  "Data status": [
+    "État des données",
+    "حالة البيانات"
+  ],
+  "accidents ·": [
+    "accidents ·",
+    "حادث ·"
+  ],
+  "road users": [
+    "usagers",
+    "من مستخدمي الطريق"
+  ],
+  "Last import ·": [
+    "Dernier import ·",
+    "آخر استيراد ·"
+  ],
+  "View data quality →": [
+    "Voir la qualité des données →",
+    "عرض جودة البيانات ←"
+  ],
+  "Connection failed": [
+    "Échec de la connexion",
+    "فشل الاتصال"
+  ],
+  "Road safety overview": [
+    "Sécurité routière",
+    "نظرة عامة على السلامة المرورية"
+  ],
+  "Commune": [
+    "Commune",
+    "بلدية"
+  ],
+  "Road accident statistics": [
+    "Statistiques des accidents de la route",
+    "إحصاءات حوادث المرور"
+  ],
+  "Language": [
+    "Langue",
+    "اللغة"
+  ],
+  "Unable to load data": [
+    "Chargement impossible",
+    "تعذّر تحميل البيانات"
+  ],
+  "Retry": [
+    "Réessayer",
+    "إعادة المحاولة"
+  ],
+  "Try widening your date range or clearing location/severity filters.": [
+    "Élargissez la période ou réinitialisez les filtres.",
+    "وسّع الفترة أو أعد ضبط عوامل التصفية."
+  ],
+  "Day": [
+    "Jour",
+    "اليوم"
+  ],
+  "Total": [
+    "Total",
+    "المجموع"
+  ],
+  "Accident density": [
+    "Densité des accidents",
+    "كثافة الحوادث"
+  ],
+  "Switch to departments": [
+    "Afficher les départements",
+    "عرض الأقاليم"
+  ],
+  "Departments": [
+    "Départements",
+    "الأقاليم"
+  ],
+  "Open accident heatmap": [
+    "Ouvrir la carte thermique",
+    "فتح الخريطة الحرارية"
+  ],
+  "Loading map…": [
+    "Chargement de la carte…",
+    "جارٍ تحميل الخريطة…"
+  ],
+  "Low": [
+    "Faible",
+    "منخفضة"
+  ],
+  "High": [
+    "Élevée",
+    "مرتفعة"
+  ],
+  "Explore map": [
+    "Explorer",
+    "استكشاف"
+  ],
+  "By department": [
+    "Par département",
+    "حسب الإقليم"
+  ],
+  "Show heatmap": [
+    "Afficher la carte thermique",
+    "عرض الخريطة الحرارية"
+  ],
+  "Open geographic map": [
+    "Ouvrir la carte",
+    "فتح الخريطة"
+  ],
+  "Map unavailable": [
+    "Carte indisponible",
+    "الخريطة غير متاحة"
+  ],
+  "Metropolitan France. Select a department to filter.": [
+    "France métropolitaine. Choisissez un département.",
+    "فرنسا الأوروبية. اختر إقليمًا للتصفية."
+  ],
+  "Lowest volume": [
+    "Volume le plus faible",
+    "أقل عدد"
+  ],
+  "From": [
+    "À partir du",
+    "من"
+  ],
+  "Total accidents": [
+    "Total des accidents",
+    "مجموع الحوادث"
+  ],
+  "Minor accidents": [
+    "Accidents légers",
+    "حوادث طفيفة"
+  ],
+  "Serious accidents": [
+    "Accidents graves",
+    "حوادث خطيرة"
+  ],
+  "Fatal accidents": [
+    "Accidents mortels",
+    "حوادث مميتة"
+  ],
+  "per active day": [
+    "par jour avec accident",
+    "لكل يوم شهد حوادث"
+  ],
+  "of accidents": [
+    "des accidents",
+    "من الحوادث"
+  ],
+  "per month": [
+    "par mois",
+    "شهريًا"
+  ],
+  "fatalities": [
+    "décès",
+    "وفاة"
+  ],
+  "All accidents": [
+    "Tous les accidents",
+    "جميع الحوادث"
+  ],
+  "Serious or fatal": [
+    "Graves ou mortels",
+    "خطيرة أو مميتة"
+  ],
+  "Daily": [
+    "Par jour",
+    "يومي"
+  ],
+  "Monthly": [
+    "Par mois",
+    "شهري"
+  ],
+  "Weekly": [
+    "Par semaine",
+    "أسبوعي"
+  ],
+  "Accident trends": [
+    "Évolution des accidents",
+    "تطور الحوادث"
+  ],
+  "Trend interval": [
+    "Intervalle",
+    "الفاصل الزمني"
+  ],
+  "Hour": [
+    "Heure",
+    "الساعة"
+  ],
+  "Weekday": [
+    "Jour de la semaine",
+    "يوم الأسبوع"
+  ],
+  "Accidents by hour": [
+    "Accidents par heure",
+    "الحوادث حسب الساعة"
+  ],
+  "Accidents by weekday": [
+    "Accidents par jour de la semaine",
+    "الحوادث حسب يوم الأسبوع"
+  ],
+  "Accidents by month": [
+    "Accidents par mois",
+    "الحوادث حسب الشهر"
+  ],
+  "Group accidents by": [
+    "Regrouper par",
+    "تصنيف حسب"
+  ],
+  "Month": [
+    "Mois",
+    "الشهر"
+  ],
+  "Road user injuries": [
+    "Gravité des blessures",
+    "درجة الإصابة"
+  ],
+  "Road users": [
+    "Usagers",
+    "مستخدمو الطريق"
+  ],
+  "Hospitalized": [
+    "Hospitalisés",
+    "نُقلوا إلى المستشفى"
+  ],
+  "No accident records match the selected filters.": [
+    "Aucun accident pour ces filtres.",
+    "لا توجد حوادث تطابق التصفية."
+  ],
+  "Vehicles involved": [
+    "Véhicules impliqués",
+    "المركبات المعنية"
+  ],
+  "Serious injuries": [
+    "Blessés hospitalisés",
+    "مصابون بالمستشفى"
+  ],
+  "Peak hour": [
+    "Heure de pointe",
+    "ساعة الذروة"
+  ],
+  "Most accidents": [
+    "Département en tête",
+    "الإقليم الأكثر تسجيلًا للحوادث"
+  ],
+  "Top departments": [
+    "Départements les plus touchés",
+    "الأقاليم الأكثر تأثرًا"
+  ],
+  "Select a department to filter the dashboard": [
+    "Sélectionnez un département pour filtrer les données",
+    "اختر إقليمًا لتصفية البيانات"
+  ],
+  "Weather conditions": [
+    "Météo",
+    "الطقس"
+  ],
+  "Accidents by recorded weather": [
+    "Accidents par condition météo",
+    "الحوادث حسب الطقس"
+  ],
+  "People by road user type": [
+    "Usagers par catégorie",
+    "مستخدمو الطريق حسب الفئة"
+  ],
+  "All road users and those killed or hospitalized": [
+    "Ensemble des usagers et victimes tuées ou hospitalisées",
+    "جميع المستخدمين والقتلى والجرحى في المستشفى"
+  ],
+  "Killed or hospitalized": [
+    "Tués ou hospitalisés",
+    "قتلى أو مصابون بالمستشفى"
+  ],
+  "Accidents are classified by the most severe injury recorded.": [
+    "Les accidents sont classés selon la blessure la plus grave.",
+    "تصنّف الحوادث حسب أشد إصابة مسجلة."
+  ],
+  "days with accidents.": [
+    "jours avec accident.",
+    "يومًا شهدت حوادث."
+  ],
+  "Change between the first and second halves of 2024 ·": [
+    "Évolution entre les deux semestres de 2024 ·",
+    "التغير بين نصفي عام 2024 ·"
+  ],
+  "accidents": [
+    "accidents",
+    "حادث"
+  ],
+  "GPS markers": [
+    "Repères GPS",
+    "علامات GPS"
+  ],
+  "Fatal": [
+    "Mortel",
+    "مميت"
+  ],
+  "Minor": [
+    "Léger",
+    "طفيف"
+  ],
+  "valid locations shown, ordered by severity code and date.": [
+    "positions affichées, classées par code de gravité et date.",
+    "موقعًا معروضًا حسب رمز الخطورة والتاريخ."
+  ],
+  "in view": [
+    "visibles",
+    "ضمن الخريطة"
+  ],
+  "Time of day": [
+    "Heure",
+    "الساعة"
+  ],
+  "All hours": [
+    "Toute la journée",
+    "كل الساعات"
+  ],
+  "Radius": [
+    "Rayon",
+    "نصف القطر"
+  ],
+  "Heat radius in pixels": [
+    "Rayon en pixels",
+    "نصف القطر بالبكسل"
+  ],
+  "Pause hourly playback": [
+    "Mettre en pause",
+    "إيقاف مؤقت"
+  ],
+  "Play hourly playback": [
+    "Lancer la lecture horaire",
+    "تشغيل العرض بالساعة"
+  ],
+  "Hourly accident totals in view": [
+    "Accidents visibles par heure",
+    "الحوادث الظاهرة حسب الساعة"
+  ],
+  "Map area": [
+    "Zone géographique",
+    "المنطقة"
+  ],
+  "Overseas": [
+    "Outre-mer",
+    "أقاليم ما وراء البحار"
+  ],
+  "Metropolitan France": [
+    "France métropolitaine",
+    "فرنسا الأوروبية"
+  ],
+  "Department rankings": [
+    "Classement des départements",
+    "ترتيب الأقاليم"
+  ],
+  "Accidents across all hours": [
+    "Accidents toutes heures confondues",
+    "الحوادث في جميع الساعات"
+  ],
+  "Name or code": [
+    "Nom ou code",
+    "الاسم أو الرمز"
+  ],
+  "Search departments": [
+    "Rechercher un département",
+    "البحث عن إقليم"
+  ],
+  "Departments unavailable": [
+    "Départements indisponibles",
+    "الأقاليم غير متاحة"
+  ],
+  "No matching department": [
+    "Aucun département trouvé",
+    "لا توجد نتائج"
+  ],
+  "fatal ·": [
+    "mortels ·",
+    "مميتة ·"
+  ],
+  "% serious or fatal": [
+    "% graves ou mortels",
+    "% خطيرة أو مميتة"
+  ],
+  "geolocated accidents across all hours.": [
+    "accidents géolocalisés sur la journée complète.",
+    "حادثًا محدد الموقع في جميع الساعات."
+  ],
+  "Colour shows relative density at the current zoom and radius. Press play to compare hours across the selected dates.": [
+    "La couleur indique la densité relative au zoom et au rayon choisis. Lancez la lecture pour comparer les heures.",
+    "يُظهر اللون الكثافة النسبية وفق التكبير ونصف القطر. شغّل العرض لمقارنة الساعات."
+  ],
+  "Shading reflects accident counts by department. Select a department to focus the map.": [
+    "La couleur indique le nombre d’accidents. Choisissez un département pour le voir en détail.",
+    "يعكس اللون عدد الحوادث. اختر إقليمًا لعرضه بالتفصيل."
+  ],
+  "Counts are not adjusted for traffic or population.": [
+    "Ces nombres ne tiennent pas compte du trafic ou de la population.",
+    "الأعداد لا تراعي حركة المرور أو عدد السكان."
+  ],
+  "Accident density map": [
+    "Carte de densité des accidents",
+    "خريطة كثافة الحوادث"
+  ],
+  "No geolocated accidents": [
+    "Aucun accident géolocalisé",
+    "لا توجد حوادث محددة الموقع"
+  ],
+  "Zoom in": [
+    "Zoom avant",
+    "تكبير"
+  ],
+  "Zoom out": [
+    "Zoom arrière",
+    "تصغير"
+  ],
+  "Recenter map": [
+    "Recentrer la carte",
+    "إعادة توسيط الخريطة"
+  ],
+  "Recenter": [
+    "Recentrer",
+    "توسيط"
+  ],
+  "Streets": [
+    "Rues",
+    "الشوارع"
+  ],
+  "Some street tiles are unavailable.": [
+    "Certaines rues ne peuvent pas être affichées.",
+    "بعض أجزاء الخريطة غير متاحة."
+  ],
+  "of": [
+    "sur",
+    "من"
+  ],
+  "Rank": [
+    "Rang",
+    "الترتيب"
+  ],
+  "Severe rate": [
+    "Part grave",
+    "نسبة الحوادث الخطيرة"
+  ],
+  "Search ID, street or city…": [
+    "Identifiant, rue ou commune…",
+    "الرقم أو الشارع أو المدينة…"
+  ],
+  "All Road Types": [
+    "Toutes les routes",
+    "كل الطرق"
+  ],
+  "All Weather": [
+    "Toutes les météos",
+    "كل حالات الطقس"
+  ],
+  "No accidents match your query.": [
+    "Aucun accident trouvé.",
+    "لا توجد حوادث مطابقة."
+  ],
+  "Matching accidents ·": [
+    "Accidents trouvés ·",
+    "الحوادث المطابقة ·"
+  ],
+  "Showing page": [
+    "Page",
+    "صفحة"
+  ],
+  "Previous page": [
+    "Page précédente",
+    "الصفحة السابقة"
+  ],
+  "Next page": [
+    "Page suivante",
+    "الصفحة التالية"
+  ],
+  "Record ID": [
+    "Identifiant",
+    "المعرّف"
+  ],
+  "Date & Time": [
+    "Date et heure",
+    "التاريخ والوقت"
+  ],
+  "City / Address": [
+    "Commune et adresse",
+    "المدينة والعنوان"
+  ],
+  "Road & Weather": [
+    "Route et météo",
+    "الطريق والطقس"
+  ],
+  "Severity": [
+    "Gravité",
+    "الخطورة"
+  ],
+  "Veh / Users": [
+    "Véh. / Usagers",
+    "المركبات والأشخاص"
+  ],
+  "Details": [
+    "Détails",
+    "التفاصيل"
+  ],
+  "veh ·": [
+    "véh. ·",
+    "مركبة ·"
+  ],
+  "usr": [
+    "usag.",
+    "مستخدم"
+  ],
+  "Inspect": [
+    "Consulter",
+    "عرض"
+  ],
+  "Accident #": [
+    "Accident n°",
+    "حادث رقم"
+  ],
+  "Relational BAAC breakdown": [
+    "Détails du fichier BAAC",
+    "تفاصيل سجل BAAC"
+  ],
+  "Close record": [
+    "Fermer la fiche",
+    "إغلاق السجل"
+  ],
+  "Date:": [
+    "Date",
+    "التاريخ"
+  ],
+  "Location:": [
+    "Lieu",
+    "الموقع"
+  ],
+  "Address:": [
+    "Adresse",
+    "العنوان"
+  ],
+  "Road:": [
+    "Route",
+    "الطريق"
+  ],
+  "Conditions:": [
+    "Conditions",
+    "الظروف"
+  ],
+  "Collision:": [
+    "Collision",
+    "التصادم"
+  ],
+  "Vehicles Involved (": [
+    "Véhicules impliqués (",
+    "المركبات المعنية ("
+  ],
+  "Road Users Involved (": [
+    "Usagers impliqués (",
+    "الأشخاص المعنيون ("
+  ],
+  "· Age": [
+    "· Âge",
+    "· العمر"
+  ],
+  "· Trip:": [
+    "· Trajet",
+    "· الرحلة"
+  ],
+  "· Safety:": [
+    "· Protection",
+    "· الحماية"
+  ],
+  "City (Commune)": [
+    "Commune",
+    "البلدية"
+  ],
+  "acc.)": [
+    "acc.)",
+    "حادث)"
+  ],
+  "Search City / Commune": [
+    "Rechercher une commune",
+    "البحث عن بلدية"
+  ],
+  "Type city name (e.g. Lyon, Marseille, Nice)...": [
+    "Nom de ville, par exemple Lyon…",
+    "اكتب اسم المدينة مثل Lyon…"
+  ],
+  "Select City (": [
+    "Commune (",
+    "البلدية ("
+  ],
+  "shown)": [
+    "résultats)",
+    "نتيجة)"
+  ],
+  "Choose a city": [
+    "Choisir une commune",
+    "اختر مدينة"
+  ],
+  "Selected City": [
+    "Commune choisie",
+    "البلدية المحددة"
+  ],
+  "Selected Department": [
+    "Département choisi",
+    "الإقليم المحدد"
+  ],
+  "Total Accidents": [
+    "Total des accidents",
+    "مجموع الحوادث"
+  ],
+  "vehicles involved": [
+    "véhicules impliqués",
+    "مركبة معنية"
+  ],
+  "Road Users & Fatalities": [
+    "Usagers et décès",
+    "المستخدمون والوفيات"
+  ],
+  "killed ·": [
+    "tués ·",
+    "قتيل ·"
+  ],
+  "Peak weekday": [
+    "Jour de pointe",
+    "يوم الذروة"
+  ],
+  "24-Hour Accident Profile (00:00 – 23:00) —": [
+    "Répartition sur 24 heures —",
+    "توزيع الحوادث خلال 24 ساعة —"
+  ],
+  "Red marks the hours with the most accidents.": [
+    "Les heures les plus chargées figurent en rouge.",
+    "يشير الأحمر إلى ساعات الذروة."
+  ],
+  "Accidents": [
+    "Accidents",
+    "الحوادث"
+  ],
+  "Weekday × Hour Accident Heatmap (00:00 – 23:00)": [
+    "Densité par jour et par heure",
+    "كثافة الحوادث حسب اليوم والساعة"
+  ],
+  "Rows = Days of week · Columns = Hours · Darker green indicates higher accident concentration": [
+    "Jours en lignes et heures en colonnes. Un vert foncé indique plus d’accidents.",
+    "الصفوف للأيام والأعمدة للساعات. الأخضر الداكن يشير إلى حوادث أكثر."
+  ],
+  "Monthly Accident Trend": [
+    "Évolution mensuelle",
+    "الاتجاه الشهري"
+  ],
+  "Severe/Fatal": [
+    "Graves ou mortels",
+    "خطيرة أو مميتة"
+  ],
+  "Most Represented Vehicle Categories": [
+    "Véhicules les plus fréquents",
+    "أكثر المركبات شيوعًا"
+  ],
+  "Vehicles": [
+    "Véhicules",
+    "المركبات"
+  ],
+  "Severity & Frequent Road Conditions": [
+    "Gravité et conditions routières",
+    "الخطورة وحالة الطرق"
+  ],
+  "Most Frequent Road & Weather Conditions": [
+    "Routes et conditions météo fréquentes",
+    "الطرق والطقس الأكثر شيوعًا"
+  ],
+  "Top Cities in": [
+    "Communes les plus touchées ·",
+    "المدن الأكثر تأثرًا ·"
+  ],
+  "Click any city to inspect its 24h profile": [
+    "Choisissez une commune pour voir son profil horaire",
+    "اختر مدينة لعرض توزيعها بالساعة"
+  ],
+  "acc. (": [
+    "acc. (",
+    "حادث ("
+  ],
+  "fatal)": [
+    "mortels)",
+    "مميت)"
+  ],
+  "Compare With Another City": [
+    "Comparer avec une autre commune",
+    "المقارنة مع مدينة أخرى"
+  ],
+  "Select a city from the current list to compare side by side": [
+    "Choisissez une commune de la liste pour comparer les résultats",
+    "اختر مدينة من القائمة لمقارنة النتائج"
+  ],
+  "-- Choose a city to compare --": [
+    "Choisir une commune à comparer",
+    "اختر مدينة للمقارنة"
+  ],
+  "Accidents:": [
+    "Accidents",
+    "الحوادث"
+  ],
+  "Fatalities:": [
+    "Décès",
+    "الوفيات"
+  ],
+  "Peak Hour:": [
+    "Heure de pointe",
+    "ساعة الذروة"
+  ],
+  "Peak Day:": [
+    "Jour de pointe",
+    "يوم الذروة"
+  ],
+  "No temporal records match the selected filters.": [
+    "Aucune donnée pour cette période.",
+    "لا توجد بيانات للفترة المحددة."
+  ],
+  "Automated Insights (Computed From Active Dataset & Filters)": [
+    "Points clés de la sélection",
+    "أبرز نتائج التصفية"
+  ],
+  "24-Hour Accident Volume vs Severe/Fatal Share (%)": [
+    "Accidents et part des accidents graves ou mortels par heure",
+    "عدد الحوادث ونسبة الخطيرة أو المميتة حسب الساعة"
+  ],
+  "Notice how nighttime hours often carry fewer total accidents but a higher severity rate": [
+    "Comparez le volume et la gravité des accidents selon l’heure.",
+    "قارن عدد الحوادث وخطورتها حسب الساعة."
+  ],
+  "Severe/Fatal Rate (%)": [
+    "Part grave ou mortelle (%)",
+    "نسبة الخطيرة أو المميتة (%)"
+  ],
+  "Weekday × Hour Heatmap": [
+    "Densité par jour et par heure",
+    "الكثافة حسب اليوم والساعة"
+  ],
+  "Seasonal Analysis": [
+    "Analyse saisonnière",
+    "التحليل الموسمي"
+  ],
+  "Weekend vs Weekday": [
+    "Week-end et semaine",
+    "عطلة نهاية الأسبوع وأيام العمل"
+  ],
+  "Daily avg:": [
+    "Moyenne quotidienne",
+    "المتوسط اليومي"
+  ],
+  "Severe/Fatal share:": [
+    "Part grave ou mortelle",
+    "نسبة الخطيرة أو المميتة"
+  ],
+  "Daytime vs Nighttime (BAAC Lighting)": [
+    "Jour et nuit selon l’éclairage BAAC",
+    "النهار والليل حسب إضاءة BAAC"
+  ],
+  "Estimate accident likelihood and severity for a specific place, time and road environment.": [
+    "Estimez la probabilité et la gravité selon le lieu, l’heure et la route.",
+    "قدّر احتمال الحادث وخطورته حسب المكان والساعة والطريق."
+  ],
+  "Scenario settings": [
+    "Paramètres du scénario",
+    "إعدادات السيناريو"
+  ],
+  "Select time, department, and road environment to run live ML inference": [
+    "Sélectionnez l’heure, le département et les conditions de circulation",
+    "حدّد الوقت والإقليم وظروف المرور"
+  ],
+  "Hour (": [
+    "Heure (",
+    "الساعة ("
+  ],
+  "Day of Week": [
+    "Jour de la semaine",
+    "يوم الأسبوع"
+  ],
+  "Speed Limit (VMA:": [
+    "Vitesse limite (VMA",
+    "السرعة القصوى ("
+  ],
+  "Lighting (lum)": [
+    "Éclairage",
+    "الإضاءة"
+  ],
+  "Weather (atm)": [
+    "Météo",
+    "الطقس"
+  ],
+  "Road Type (catr)": [
+    "Type de route",
+    "نوع الطريق"
+  ],
+  "Built-up Area": [
+    "Agglomération",
+    "المنطقة العمرانية"
+  ],
+  "Running Model...": [
+    "Calcul en cours…",
+    "جارٍ الحساب…"
+  ],
+  "Estimate Risk": [
+    "Estimer le risque",
+    "تقدير المخاطر"
+  ],
+  "Hourly Accident Probability": [
+    "Probabilité horaire d’accident",
+    "احتمال حادث خلال ساعة"
+  ],
+  "National slot avg:": [
+    "Moyenne nationale",
+    "المتوسط الوطني"
+  ],
+  "Very High": [
+    "Très élevé",
+    "مرتفع جدًا"
+  ],
+  "Relative Risk Index": [
+    "Indice de risque relatif",
+    "مؤشر الخطر النسبي"
+  ],
+  "Risk Tier:": [
+    "Niveau de risque",
+    "مستوى الخطر"
+  ],
+  "Severe/Fatal Probability (Conditional)": [
+    "Probabilité conditionnelle de gravité",
+    "احتمال الخطورة المشروط"
+  ],
+  "National avg:": [
+    "Moyenne nationale",
+    "المتوسط الوطني"
+  ],
+  "Target Scope": [
+    "Zone étudiée",
+    "النطاق المدروس"
+  ],
+  "Predicted 24-Hour Occurrence Probability Curve": [
+    "Probabilité estimée sur 24 heures",
+    "الاحتمال المقدّر خلال 24 ساعة"
+  ],
+  "For": [
+    "Pour",
+    "في"
+  ],
+  "on selected weekday & month": [
+    "selon le jour et le mois choisis",
+    "حسب اليوم والشهر المحددين"
+  ],
+  "Occurrence Prob.": [
+    "Probabilité",
+    "الاحتمال"
+  ],
+  "Prediction Explainability (Marginal Feature Drivers)": [
+    "Facteurs explicatifs de la prédiction",
+    "العوامل المؤثرة في التوقّع"
+  ],
+  "Counterfactual contribution relative to neutral baseline": [
+    "Contribution par rapport au scénario de référence",
+    "المساهمة مقارنة بالسيناريو المرجعي"
+  ],
+  "Occurrence Drivers": [
+    "Facteurs de survenue",
+    "عوامل الوقوع"
+  ],
+  "Severity Drivers": [
+    "Facteurs de gravité",
+    "عوامل الخطورة"
+  ],
+  "Occurrence Model Benchmark (Out-of-Time Oct–Dec 2024)": [
+    "Modèles de survenue · Test d’octobre à décembre 2024",
+    "نماذج الوقوع · اختبار أكتوبر إلى ديسمبر 2024"
+  ],
+  "Selected:": [
+    "Modèle retenu",
+    "النموذج المختار"
+  ],
+  "Model": [
+    "Modèle",
+    "النموذج"
+  ],
+  "Brier Score": [
+    "Score de Brier",
+    "درجة براير"
+  ],
+  "Log Loss": [
+    "Perte logarithmique",
+    "الخسارة اللوغاريتمية"
+  ],
+  "Permutation AUC Drop": [
+    "Baisse d’AUC par permutation",
+    "انخفاض AUC بالتبديل"
+  ],
+  "Conditional Severity Model Benchmark (Out-of-Time Oct–Dec 2024)": [
+    "Modèles de gravité · Test d’octobre à décembre 2024",
+    "نماذج الخطورة · اختبار أكتوبر إلى ديسمبر 2024"
+  ],
+  "Historical simulation": [
+    "Simulation historique",
+    "محاكاة تاريخية"
+  ],
+  "Events follow the original sequence of the 2024 BAAC records. This feed does not report current accidents.": [
+    "Les accidents de 2024 sont rejoués dans leur ordre chronologique.",
+    "يعرض هذا البث حوادث 2024 المسجلة بترتيبها الزمني."
+  ],
+  "Playing": [
+    "En lecture",
+    "قيد التشغيل"
+  ],
+  "Paused": [
+    "En pause",
+    "متوقف مؤقتًا"
+  ],
+  "Pause": [
+    "Pause",
+    "إيقاف مؤقت"
+  ],
+  "Resume": [
+    "Reprendre",
+    "متابعة"
+  ],
+  "Speed:": [
+    "Vitesse",
+    "السرعة"
+  ],
+  "Simulated Replay Map": [
+    "Carte de la simulation",
+    "خريطة المحاكاة"
+  ],
+  "Markers appear chronologically from 2024 BAAC history": [
+    "Les points suivent la chronologie des accidents de 2024",
+    "تظهر النقاط حسب تسلسل حوادث 2024"
+  ],
+  "Chronological Replay Feed": [
+    "Fil chronologique",
+    "السجل الزمني"
+  ],
+  "Most recent 40 replayed historical events": [
+    "Les 40 derniers événements rejoués",
+    "آخر 40 حدثًا معروضًا"
+  ],
+  "SIMULATION": [
+    "SIMULATION",
+    "محاكاة"
+  ],
+  "veh /": [
+    "véh. /",
+    "مركبة /"
+  ],
+  "Source:": [
+    "Source",
+    "المصدر"
+  ],
+  "(preserved) → Backup:": [
+    "(conservée) → Sauvegarde",
+    "(محفوظ) ← نسخة احتياطية"
+  ],
+  "→ Cleaned DB:": [
+    "→ Base nettoyée",
+    "← قاعدة منقّحة"
+  ],
+  "Running ETL Pipeline...": [
+    "Traitement en cours…",
+    "جارٍ المعالجة…"
+  ],
+  "Re-run ETL Pipeline": [
+    "Relancer le traitement ETL",
+    "إعادة تشغيل معالجة البيانات"
+  ],
+  "Original / Cleaned Records": [
+    "Lignes d’origine et nettoyées",
+    "السجلات الأصلية والمنقّحة"
+  ],
+  "Retention:": [
+    "Conservation",
+    "نسبة الاحتفاظ"
+  ],
+  "Core Completeness": [
+    "Complétude des champs clés",
+    "اكتمال الحقول الأساسية"
+  ],
+  "Overall cell completeness:": [
+    "Complétude globale",
+    "الاكتمال العام"
+  ],
+  "Duplicates / Rejected": [
+    "Doublons et rejets",
+    "التكرارات والمرفوضات"
+  ],
+  "Zero exact duplicates; valid records preserved": [
+    "Aucun doublon exact, lignes valides conservées",
+    "لا تكرارات مطابقة، حُفظت السجلات السليمة"
+  ],
+  "Coordinate Validity": [
+    "Validité des coordonnées",
+    "صلاحية الإحداثيات"
+  ],
+  "swapped repaired ·": [
+    "inversions corrigées ·",
+    "إحداثيات معكوسة صُححت ·"
+  ],
+  "flagged": [
+    "signalées",
+    "معلّمة"
+  ],
+  "Documented Cleaning Transformations": [
+    "Opérations de nettoyage",
+    "عمليات التنظيف"
+  ],
+  "All operations performed on base_finale.csv -> base_final_clean": [
+    "De base_finale.csv à base_final_clean",
+    "من base_finale.csv إلى base_final_clean"
+  ],
+  "Post-Cleaning Missing Values Audit": [
+    "Valeurs manquantes après nettoyage",
+    "القيم المفقودة بعد التنظيف"
+  ],
+  "Preserved as NULL without inventing data": [
+    "Valeurs absentes conservées à NULL",
+    "حُفظت القيم المفقودة بصيغة NULL"
+  ],
+  "Column": [
+    "Colonne",
+    "العمود"
+  ],
+  "Missing Count": [
+    "Valeurs manquantes",
+    "القيم المفقودة"
+  ],
+  "% Missing": [
+    "% manquant",
+    "نسبة المفقود"
+  ],
+  "ETL Execution & Import History": [
+    "Historique des imports et traitements",
+    "سجل الاستيراد والمعالجة"
+  ],
+  "Run At (UTC)": [
+    "Date (UTC)",
+    "الوقت (UTC)"
+  ],
+  "Source": [
+    "Source",
+    "المصدر"
+  ],
+  "Original": [
+    "Origine",
+    "الأصل"
+  ],
+  "Cleaned": [
+    "Nettoyé",
+    "المنقّح"
+  ],
+  "Status": [
+    "État",
+    "الحالة"
+  ],
+  "Notes": [
+    "Notes",
+    "ملاحظات"
+  ],
+  "rows": [
+    "lignes",
+    "صفوف"
+  ],
+  "Summary": [
+    "Synthèse",
+    "الملخص"
+  ],
+  "Calendar": [
+    "Périodes",
+    "الفترات"
+  ],
+  "Users": [
+    "Usagers",
+    "المستخدمون"
+  ],
+  "Models": [
+    "Modèles",
+    "النماذج"
+  ],
+  "Dictionary": [
+    "Dictionnaire",
+    "الدليل"
+  ],
+  "Monthly accidents": [
+    "Accidents par mois",
+    "الحوادث حسب الشهر"
+  ],
+  "Period": [
+    "Période",
+    "الفترة"
+  ],
+  "Fatalities": [
+    "Décès",
+    "الوفيات"
+  ],
+  "In hospital": [
+    "Hospitalisés",
+    "في المستشفى"
+  ],
+  "Serious": [
+    "Graves",
+    "خطيرة"
+  ],
+  "Severe share": [
+    "Part grave ou mortelle",
+    "نسبة الخطيرة والمميتة"
+  ],
+  "Address": [
+    "Adresse",
+    "العنوان"
+  ],
+  "Weather": [
+    "Météo",
+    "الطقس"
+  ],
+  "Lighting": [
+    "Éclairage",
+    "الإضاءة"
+  ],
+  "Road": [
+    "Route",
+    "الطريق"
+  ],
+  "Date": [
+    "Date",
+    "التاريخ"
+  ],
+  "Vehicle ID": [
+    "ID véhicule",
+    "معرّف المركبة"
+  ],
+  "User ID": [
+    "ID usager",
+    "معرّف الشخص"
+  ],
+  "Vehicle": [
+    "Véhicule",
+    "المركبة"
+  ],
+  "Type": [
+    "Type",
+    "النوع"
+  ],
+  "Category": [
+    "Catégorie",
+    "الفئة"
+  ],
+  "Sex": [
+    "Sexe",
+    "الجنس"
+  ],
+  "Age": [
+    "Âge",
+    "العمر"
+  ],
+  "Trip": [
+    "Trajet",
+    "الرحلة"
+  ],
+  "Safety": [
+    "Protection",
+    "الحماية"
+  ],
+  "Target": [
+    "Cible",
+    "الهدف"
+  ],
+  "Selected": [
+    "Retenu",
+    "المختار"
+  ],
+  "Occurrence": [
+    "Survenue",
+    "الوقوع"
+  ],
+  "Yes": [
+    "Oui",
+    "نعم"
+  ],
+  "No": [
+    "Non",
+    "لا"
+  ],
+  "Field": [
+    "Champ",
+    "الحقل"
+  ],
+  "Definition": [
+    "Définition",
+    "التعريف"
+  ],
+  "Accident ID": [
+    "ID accident",
+    "معرّف الحادث"
+  ],
+  "Accident identifier shared by accidents, vehicles and road users.": [
+    "Identifiant commun aux accidents, aux véhicules et aux usagers.",
+    "معرّف مشترك بين الحوادث والمركبات والمستخدمين."
+  ],
+  "Official municipality code. Leading zeros are significant.": [
+    "Code officiel de commune. Les zéros initiaux sont significatifs.",
+    "رمز البلدية الرسمي مع الأصفار البادئة."
+  ],
+  "Accidents with at least one death or hospital admission, divided by all accidents.": [
+    "Part des accidents avec au moins un décès ou une hospitalisation.",
+    "نسبة الحوادث التي نتج عنها وفاة أو إصابة استدعت دخول المستشفى."
+  ],
+  "People killed, counted individually.": [
+    "Personnes décédées, comptées individuellement.",
+    "عدد الأشخاص الذين توفوا."
+  ],
+  "Speed limit in km/h.": [
+    "Vitesse maximale autorisée en km/h.",
+    "السرعة القصوى المسموح بها بالكيلومتر في الساعة."
+  ],
+  "One row per vehicle involved in the selection.": [
+    "Une ligne par véhicule impliqué dans la sélection.",
+    "صف لكل مركبة معنية ضمن التصفية."
+  ],
+  "One row per person involved in the selection.": [
+    "Une ligne par personne impliquée dans la sélection.",
+    "صف لكل شخص معني ضمن التصفية."
+  ],
+  "National validation, October–December 2024. Filters do not apply.": [
+    "Validation nationale, octobre à décembre 2024. Hors filtres.",
+    "تقييم وطني من أكتوبر إلى ديسمبر 2024، مستقل عن التصفية."
+  ],
+  "Accidents by month, then by hour of day.": [
+    "Accidents par mois, puis par heure de la journée.",
+    "الحوادث حسب الشهر ثم حسب الساعة."
+  ],
+  "Road safety report": [
+    "Bilan de sécurité routière",
+    "تقرير السلامة المرورية"
+  ],
+  "Geographical distribution": [
+    "Répartition géographique",
+    "التوزيع الجغرافي"
+  ],
+  "People and models": [
+    "Usagers et modèles",
+    "المستخدمون والنماذج"
+  ],
+  "Filtered selection": [
+    "Sélection filtrée",
+    "البيانات المحددة"
+  ],
+  "No matching accidents": [
+    "Aucun accident correspondant",
+    "لا توجد حوادث مطابقة"
+  ],
+  "Generated": [
+    "Généré le",
+    "تاريخ الإصدار"
+  ],
+  "Volume and severity": [
+    "Volume et gravité",
+    "العدد والخطورة"
+  ],
+  "At least one death": [
+    "Au moins un décès",
+    "وفاة واحدة على الأقل"
+  ],
+  "Hospital admission without a death": [
+    "Hospitalisation sans décès",
+    "دخول المستشفى دون وفاة"
+  ],
+  "Minor injuries only": [
+    "Blessures légères uniquement",
+    "إصابات طفيفة فقط"
+  ],
+  "Most frequent time slot": [
+    "Créneau le plus fréquent",
+    "الفترة الأكثر تكرارًا"
+  ],
+  "Reading the figures": [
+    "Clés de lecture",
+    "قراءة الأرقام"
+  ],
+  "Compare these volumes with traffic counts before prioritising interventions.": [
+    "Comparez ces volumes au trafic local avant de définir les priorités d’intervention.",
+    "قارن هذه الأعداد بحجم المرور المحلي قبل تحديد أولويات التدخل."
+  ],
+  "National model evaluation": [
+    "Évaluation nationale des modèles",
+    "التقييم الوطني للنماذج"
+  ],
+  "The first model estimates whether an accident occurs in a department in one hour.": [
+    "Le premier modèle estime la survenue d’un accident dans un département en une heure.",
+    "يقدّر النموذج الأول وقوع حادث في إقليم خلال ساعة واحدة."
+  ],
+  "The second estimates severity given that an accident has occurred.": [
+    "Le second estime la gravité si un accident se produit.",
+    "يقدّر النموذج الثاني الخطورة في حال وقوع حادث."
+  ],
+  "The map uses valid coordinates only. Tables include the entire selection.": [
+    "La carte utilise les coordonnées valides. Les tableaux couvrent toute la sélection.",
+    "تعرض الخريطة الإحداثيات الصالحة وتشمل الجداول جميع السجلات المحددة."
+  ],
+  "Geolocated": [
+    "Géolocalisés",
+    "محددة الموقع"
+  ],
+  "On map": [
+    "Sur la carte",
+    "على الخريطة"
+  ],
+  "People by injury severity": [
+    "Usagers par gravité des blessures",
+    "المستخدمون حسب درجة الإصابة"
+  ],
+  "Accident counts by department": [
+    "Accidents par département",
+    "الحوادث حسب الإقليم"
+  ],
+  "No valid coordinates": [
+    "Coordonnées indisponibles",
+    "لا توجد إحداثيات صالحة"
+  ],
+  "Most affected month": [
+    "Mois le plus touché",
+    "الشهر الأعلى"
+  ],
+  "Motor": [
+    "Motorisation",
+    "المحرّك"
+  ],
+  "BAAC code": [
+    "Code BAAC",
+    "رمز BAAC"
+  ],
+  "CNT": [
+    "Nombre",
+    "العدد"
+  ],
+  "Department baseline activity": [
+    "Activité de référence du département",
+    "النشاط المرجعي للإقليم"
+  ],
+  "Selected hour & rush/night profile": [
+    "Heure, pointe ou nuit",
+    "الساعة والذروة والليل"
+  ],
+  "Day of week (weekday vs weekend)": [
+    "Jour de semaine ou week-end",
+    "يوم عمل أو عطلة"
+  ],
+  "Seasonality (month)": [
+    "Saisonnalité mensuelle",
+    "الموسمية الشهرية"
+  ],
+  "Speed limit (VMA)": [
+    "Vitesse maximale",
+    "السرعة القصوى"
+  ],
+  "Road category": [
+    "Catégorie de route",
+    "فئة الطريق"
+  ],
+  "Built-up area (agg)": [
+    "Agglomération",
+    "العمران"
+  ],
+  "Lighting condition": [
+    "Éclairage",
+    "الإضاءة"
+  ],
+  "Weather condition": [
+    "Météo",
+    "الطقس"
+  ],
+  "SUCCESS": [
+    "Succès",
+    "نجاح"
+  ],
+  "Normalized into 54,402 accidents, 92,654 vehicles, 125,187 road users; repaired 9 coordinate swaps.": [
+    "54 402 accidents, 92 654 véhicules, 125 187 usagers et 9 inversions de coordonnées corrigées.",
+    "54,402 حادث و92,654 مركبة و125,187 مستخدمًا وتصحيح 9 إحداثيات معكوسة."
+  ],
+  "Uninjured": [
+    "Indemne",
+    "سليم"
+  ],
+  "Killed": [
+    "Tué",
+    "قتيل"
+  ],
+  "Hospitalized injured": [
+    "Blessé hospitalisé",
+    "مصاب بالمستشفى"
+  ],
+  "Slightly injured": [
+    "Blessé léger",
+    "إصابة طفيفة"
+  ],
+  "Driver": [
+    "Conducteur",
+    "سائق"
+  ],
+  "Passenger": [
+    "Passager",
+    "راكب"
+  ],
+  "Pedestrian": [
+    "Piéton",
+    "راجل"
+  ],
+  "Male": [
+    "Homme",
+    "ذكر"
+  ],
+  "Female": [
+    "Femme",
+    "أنثى"
+  ],
+  "Full daylight": [
+    "Plein jour",
+    "وضح النهار"
+  ],
+  "Twilight or dawn": [
+    "Aube ou crépuscule",
+    "الفجر أو الغسق"
+  ],
+  "Night without street lighting": [
+    "Nuit sans éclairage",
+    "ليل دون إنارة"
+  ],
+  "Night with street lighting off": [
+    "Nuit, éclairage éteint",
+    "ليل والإنارة مطفأة"
+  ],
+  "Night with street lighting on": [
+    "Nuit, éclairage allumé",
+    "ليل والإنارة مضاءة"
+  ],
+  "Outside built-up area": [
+    "Hors agglomération",
+    "خارج العمران"
+  ],
+  "Inside built-up area": [
+    "En agglomération",
+    "داخل العمران"
+  ],
+  "Normal": [
+    "Normale",
+    "عادي"
+  ],
+  "Light rain": [
+    "Pluie faible",
+    "مطر خفيف"
+  ],
+  "Heavy rain": [
+    "Pluie forte",
+    "مطر غزير"
+  ],
+  "Snow / Hail": [
+    "Neige ou grêle",
+    "ثلج أو بَرَد"
+  ],
+  "Fog / Smoke": [
+    "Brouillard ou fumée",
+    "ضباب أو دخان"
+  ],
+  "Strong wind / Storm": [
+    "Vent fort ou tempête",
+    "رياح أو عاصفة"
+  ],
+  "Dazzling weather": [
+    "Éblouissement",
+    "وهج"
+  ],
+  "Overcast": [
+    "Ciel couvert",
+    "غائم"
+  ],
+  "Other": [
+    "Autre",
+    "أخرى"
+  ],
+  "Two vehicles - head-on": [
+    "Choc frontal",
+    "تصادم أمامي"
+  ],
+  "Two vehicles - rear-end": [
+    "Choc arrière",
+    "تصادم خلفي"
+  ],
+  "Two vehicles - side impact": [
+    "Choc latéral",
+    "تصادم جانبي"
+  ],
+  "Three+ vehicles - chain collision": [
+    "En chaîne",
+    "تصادم متسلسل"
+  ],
+  "Three+ vehicles - multiple collisions": [
+    "Collisions multiples",
+    "تصادم متعدد"
+  ],
+  "Other collision": [
+    "Autre collision",
+    "تصادم آخر"
+  ],
+  "No collision": [
+    "Sans collision",
+    "دون تصادم"
+  ],
+  "Motorway": [
+    "Autoroute",
+    "طريق سريع"
+  ],
+  "National road": [
+    "Route nationale",
+    "طريق وطني"
+  ],
+  "Departmental road": [
+    "Route départementale",
+    "طريق إقليمي"
+  ],
+  "Municipal road": [
+    "Voie communale",
+    "طريق بلدي"
+  ],
+  "Off public network": [
+    "Hors réseau public",
+    "خارج الشبكة العامة"
+  ],
+  "Public parking lot": [
+    "Parking public",
+    "موقف عام"
+  ],
+  "Urban metropolitan road": [
+    "Voie métropolitaine",
+    "طريق حضري"
+  ],
+  "Wet": [
+    "Mouillée",
+    "مبلل"
+  ],
+  "Puddles": [
+    "Flaques",
+    "برك"
+  ],
+  "Flooded": [
+    "Inondée",
+    "مغمور"
+  ],
+  "Snowy": [
+    "Enneigée",
+    "ثلج"
+  ],
+  "Mud": [
+    "Boue",
+    "وحل"
+  ],
+  "Icy": [
+    "Verglas",
+    "جليد"
+  ],
+  "Oily / Greasy": [
+    "Corps gras",
+    "زيوت"
+  ],
+  "Undeterminable": [
+    "Indéterminé",
+    "غير محدد"
+  ],
+  "Bicycle": [
+    "Vélo",
+    "دراجة"
+  ],
+  "Moped (<50cc)": [
+    "Cyclomoteur",
+    "دراجة بمحرك"
+  ],
+  "Quadricycle (no license)": [
+    "Voiturette",
+    "سيارة صغيرة"
+  ],
+  "Passenger car": [
+    "Voiture particulière",
+    "سيارة خاصة"
+  ],
+  "Light commercial vehicle": [
+    "Utilitaire léger",
+    "مركبة تجارية خفيفة"
+  ],
+  "Heavy truck (3.5t–7.5t)": [
+    "Poids lourd 3,5–7,5 t",
+    "شاحنة 3.5–7.5 طن"
+  ],
+  "Heavy truck (>7.5t)": [
+    "Poids lourd >7,5 t",
+    "شاحنة فوق 7.5 طن"
+  ],
+  "Truck + trailer": [
+    "Camion et remorque",
+    "شاحنة بمقطورة"
+  ],
+  "Road tractor alone": [
+    "Tracteur routier seul",
+    "جرار طرقي"
+  ],
+  "Road tractor + semi-trailer": [
+    "Tracteur et semi-remorque",
+    "جرار بنصف مقطورة"
+  ],
+  "Special engine": [
+    "Engin spécial",
+    "مركبة خاصة"
+  ],
+  "Agricultural tractor": [
+    "Tracteur agricole",
+    "جرار زراعي"
+  ],
+  "Scooter <50cc": [
+    "Scooter <50 cm³",
+    "سكوتر أقل من 50"
+  ],
+  "Motorcycle (50cc–125cc)": [
+    "Moto 50–125 cm³",
+    "دراجة نارية 50–125"
+  ],
+  "Scooter (50cc–125cc)": [
+    "Scooter 50–125 cm³",
+    "سكوتر 50–125"
+  ],
+  "Motorcycle (>125cc)": [
+    "Moto >125 cm³",
+    "دراجة نارية فوق 125"
+  ],
+  "Scooter (>125cc)": [
+    "Scooter >125 cm³",
+    "سكوتر فوق 125"
+  ],
+  "Light quad": [
+    "Quad léger",
+    "رباعية خفيفة"
+  ],
+  "Heavy quad": [
+    "Quad lourd",
+    "رباعية ثقيلة"
+  ],
+  "Bus": [
+    "Autobus",
+    "حافلة"
+  ],
+  "Coach": [
+    "Autocar",
+    "حافلة سفر"
+  ],
+  "Train": [
+    "Train",
+    "قطار"
+  ],
+  "Tramway": [
+    "Tramway",
+    "ترام"
+  ],
+  "3-wheeler <=50cc": [
+    "Tricycle ≤50 cm³",
+    "ثلاثية حتى 50"
+  ],
+  "3-wheeler 50cc–125cc": [
+    "Tricycle 50–125 cm³",
+    "ثلاثية 50–125"
+  ],
+  "3-wheeler >125cc": [
+    "Tricycle >125 cm³",
+    "ثلاثية فوق 125"
+  ],
+  "Motorized personal mobility (EDPm)": [
+    "Engin de déplacement motorisé",
+    "وسيلة تنقل بمحرك"
+  ],
+  "Non-motorized personal mobility": [
+    "Engin non motorisé",
+    "وسيلة تنقل دون محرك"
+  ],
+  "E-bike (VAE)": [
+    "Vélo électrique",
+    "دراجة كهربائية"
+  ],
+  "Other vehicle": [
+    "Autre véhicule",
+    "مركبة أخرى"
+  ],
+  "Not specified": [
+    "Non précisé",
+    "غير محدد"
+  ],
+  "Home–Work": [
+    "Domicile–travail",
+    "المنزل والعمل"
+  ],
+  "Home–School": [
+    "Domicile–école",
+    "المنزل والمدرسة"
+  ],
+  "Shopping / Errands": [
+    "Courses",
+    "التسوق"
+  ],
+  "Professional use": [
+    "Professionnel",
+    "مهني"
+  ],
+  "Leisure / Promenade": [
+    "Loisirs",
+    "ترفيه"
+  ],
+  "No safety equipment": [
+    "Aucun équipement",
+    "دون معدات"
+  ],
+  "Seatbelt": [
+    "Ceinture",
+    "حزام أمان"
+  ],
+  "Helmet": [
+    "Casque",
+    "خوذة"
+  ],
+  "Child restraint": [
+    "Siège enfant",
+    "مقعد طفل"
+  ],
+  "Reflective vest": [
+    "Gilet réfléchissant",
+    "سترة عاكسة"
+  ],
+  "Airbag (2/3-wheeler)": [
+    "Airbag",
+    "وسادة هوائية"
+  ],
+  "Gloves (2/3-wheeler)": [
+    "Gants",
+    "قفازات"
+  ],
+  "Gloves + Airbag": [
+    "Gants et airbag",
+    "قفازات ووسادة"
+  ],
+  "Not determinable": [
+    "Indéterminé",
+    "غير محدد"
+  ],
+  "January": [
+    "Janvier",
+    "يناير"
+  ],
+  "February": [
+    "Février",
+    "فبراير"
+  ],
+  "March": [
+    "Mars",
+    "مارس"
+  ],
+  "April": [
+    "Avril",
+    "أبريل"
+  ],
+  "May": [
+    "Mai",
+    "مايو"
+  ],
+  "June": [
+    "Juin",
+    "يونيو"
+  ],
+  "July": [
+    "Juillet",
+    "يوليو"
+  ],
+  "August": [
+    "Août",
+    "أغسطس"
+  ],
+  "September": [
+    "Septembre",
+    "سبتمبر"
+  ],
+  "October": [
+    "Octobre",
+    "أكتوبر"
+  ],
+  "November": [
+    "Novembre",
+    "نوفمبر"
+  ],
+  "December": [
+    "Décembre",
+    "ديسمبر"
+  ],
+  "Monday": [
+    "Lundi",
+    "الاثنين"
+  ],
+  "Tuesday": [
+    "Mardi",
+    "الثلاثاء"
+  ],
+  "Wednesday": [
+    "Mercredi",
+    "الأربعاء"
+  ],
+  "Thursday": [
+    "Jeudi",
+    "الخميس"
+  ],
+  "Friday": [
+    "Vendredi",
+    "الجمعة"
+  ],
+  "Saturday": [
+    "Samedi",
+    "السبت"
+  ],
+  "Sunday": [
+    "Dimanche",
+    "الأحد"
+  ],
+  "Summer": [
+    "Été",
+    "الصيف"
+  ],
+  "Winter": [
+    "Hiver",
+    "الشتاء"
+  ],
+  "Autumn": [
+    "Automne",
+    "الخريف"
+  ],
+  "Spring": [
+    "Printemps",
+    "الربيع"
+  ],
+  "Weekend": [
+    "Week-end",
+    "عطلة الأسبوع"
+  ],
+  "Daylight": [
+    "Jour",
+    "نهار"
+  ],
+  "Twilight / Dawn": [
+    "Aube et crépuscule",
+    "الفجر والغسق"
+  ],
+  "Nighttime": [
+    "Nuit",
+    "ليل"
+  ],
+  "Unknown": [
+    "Inconnu",
+    "مجهول"
+  ],
+  "Unspecified": [
+    "Non précisé",
+    "غير محدد"
+  ],
+  "Medium": [
+    "Moyen",
+    "متوسط"
+  ],
+  "Moderate": [
+    "Modéré",
+    "معتدل"
+  ],
+  "Very Low": [
+    "Très faible",
+    "منخفض جدًا"
+  ],
+  "Jan": [
+    "Jan",
+    "يناير"
+  ],
+  "Feb": [
+    "Fév",
+    "فبراير"
+  ],
+  "Mar": [
+    "Mar",
+    "مارس"
+  ],
+  "Apr": [
+    "Avr",
+    "أبريل"
+  ],
+  "Jun": [
+    "Jui",
+    "يونيو"
+  ],
+  "Jul": [
+    "Jui",
+    "يوليو"
+  ],
+  "Aug": [
+    "Aoû",
+    "أغسطس"
+  ],
+  "Sep": [
+    "Sep",
+    "سبتمبر"
+  ],
+  "Oct": [
+    "Oct",
+    "أكتوبر"
+  ],
+  "Nov": [
+    "Nov",
+    "نوفمبر"
+  ],
+  "Dec": [
+    "Déc",
+    "ديسمبر"
+  ],
+  "Mon": [
+    "Lun",
+    "الاثنين"
+  ],
+  "Tue": [
+    "Mar",
+    "الثلاثاء"
+  ],
+  "Wed": [
+    "Mer",
+    "الأربعاء"
+  ],
+  "Thu": [
+    "Jeu",
+    "الخميس"
+  ],
+  "Fri": [
+    "Ven",
+    "الجمعة"
+  ],
+  "Sat": [
+    "Sam",
+    "السبت"
+  ],
+  "Sun": [
+    "Dim",
+    "الأحد"
+  ],
+  "Exact duplicate row check & removal": [
+    "Détection des doublons exacts",
+    "كشف التكرارات المطابقة"
+  ],
+  "Checked full-row duplicates across all 60 columns.": [
+    "Contrôle des 60 colonnes de chaque ligne.",
+    "تم التحقق من الأعمدة الستين لكل صف."
+  ],
+  "Remove UTF-8 non-breaking spaces (\\xa0) from identifiers & PR markers": [
+    "Suppression des espaces insécables des identifiants et repères",
+    "إزالة المسافات غير القابلة للفصل من المعرّفات والعلامات"
+  ],
+  "Normalize French decimal commas (,) to float in lartpc & larrout": [
+    "Normalisation des décimales de lartpc et larrout",
+    "توحيد الفاصلة العشرية في حقلي lartpc وlarrout"
+  ],
+  "lartpc: 21 values, larrout: 14032 values": [
+    "lartpc · 21 valeurs, larrout · 14 032 valeurs",
+    "lartpc · 21 قيمة، larrout · 14,032 قيمة"
+  ],
+  "Replace Excel token '#VALEURMULTI' in nbv with NULL": [
+    "Remplacement de #VALEURMULTI par NULL dans nbv",
+    "استبدال #VALEURMULTI بالقيمة NULL في nbv"
+  ],
+  "Preserved records without inventing lane counts.": [
+    "Lignes conservées sans imputer le nombre de voies.",
+    "حُفظت الصفوف دون تقدير عدد المسارات."
+  ],
+  "Nullify out-of-bounds speed limits (vma < 5 or vma > 130 km/h)": [
+    "Exclusion des vitesses hors de la plage de 5 à 130 km/h",
+    "استبعاد السرعات خارج نطاق 5 إلى 130 كم/س"
+  ],
+  "Values such as 1–4 or 300–900 km/h set to NULL rather than guessed.": [
+    "Vitesses de 1 à 4 et de 300 à 900 km/h remplacées par NULL.",
+    "استبدلت السرعات من 1 إلى 4 ومن 300 إلى 900 بالقيمة NULL."
+  ],
+  "Recompute missing age from (an - an_nais) where an_nais is valid (0–115 yrs)": [
+    "Calcul de l’âge manquant à partir de l’année de naissance",
+    "حساب العمر المفقود من سنة الميلاد"
+  ],
+  "6 rows had an_nais without age (centenarians 1914–1923).": [
+    "6 lignes avec année de naissance renseignée entre 1914 et 1923.",
+    "6 صفوف تضم سنة ميلاد بين 1914 و1923."
+  ],
+  "Validate and repair swapped/sign-flipped GPS coordinates using department GeoJSON bounds": [
+    "Validation des coordonnées selon les contours des départements",
+    "التحقق من الإحداثيات حسب حدود الأقاليم"
+  ],
+  "Repaired 7 swapped-axis accidents + 2 swapped+sign accidents (24 user rows). Nullified 3 unrecoverable out-of-bounds accidents (5 user rows) with coord_valid=0.": [
+    "9 accidents corrigés (24 usagers). Trois accidents sans coordonnées exploitables (5 usagers).",
+    "صُححت 9 حوادث تخص 24 شخصًا. 3 حوادث بلا إحداثيات صالحة تخص 5 أشخاص."
+  ]
+}

@@ -1,0 +1,12 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: road-safety-france:latest
+    container_name: road-safety-france
+    environment:
+      DATABASE_URL: sqlite:///base_final_clean.sqlite
+    ports:
+      - "8080:8000"
+    restart: unless-stopped

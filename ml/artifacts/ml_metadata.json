@@ -1,0 +1,188 @@
+{
+  "trained_at": "2026-12-09T15:17:41.840952+00:00",
+  "methodology": {
+    "exposure_grid_slots": 939888,
+    "positive_slots": 49753,
+    "zero_accident_slots": 890135,
+    "positive_slot_rate": 0.05294,
+    "validation_split": "Chronological out-of-time split: Jan–Sep 2024 (Train) vs Oct–Dec 2024 (Test)",
+    "leakage_prevention": "Department/hour/weekday baseline rates computed strictly on Jan–Sep train fold during evaluation.",
+    "severity_target": "Binary severe/fatal outcome (max_grav in {2: Killed, 3: Hospitalized}) conditional on accident occurrence.",
+    "severity_positive_rate": 0.3613
+  },
+  "occurrence": {
+    "selected_model": "Random Forest",
+    "features": [
+      "heure",
+      "jour_semaine",
+      "mois",
+      "heure_sin",
+      "heure_cos",
+      "mois_sin",
+      "mois_cos",
+      "is_weekend",
+      "is_rush_hour",
+      "is_night",
+      "dep_base_rate",
+      "dep_hour_rate",
+      "dep_weekday_rate"
+    ],
+    "benchmarks": [
+      {
+        "model": "Logistic Regression",
+        "roc_auc": 0.7708,
+        "pr_auc": 0.2018,
+        "brier_score": 0.0466,
+        "log_loss": 0.1821
+      },
+      {
+        "model": "Random Forest",
+        "roc_auc": 0.7877,
+        "pr_auc": 0.2119,
+        "brier_score": 0.0456,
+        "log_loss": 0.176
+      },
+      {
+        "model": "Gradient Boosting",
+        "roc_auc": 0.7843,
+        "pr_auc": 0.2103,
+        "brier_score": 0.0457,
+        "log_loss": 0.1772
+      }
+    ],
+    "feature_importance": [
+      {
+        "feature": "dep_hour_rate",
+        "importance": 0.05773
+      },
+      {
+        "feature": "dep_weekday_rate",
+        "importance": 0.01748
+      },
+      {
+        "feature": "dep_base_rate",
+        "importance": 0.00694
+      },
+      {
+        "feature": "jour_semaine",
+        "importance": 0.00471
+      },
+      {
+        "feature": "heure",
+        "importance": 0.00428
+      },
+      {
+        "feature": "heure_cos",
+        "importance": 0.00372
+      },
+      {
+        "feature": "is_night",
+        "importance": 0.0037
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.00362
+      },
+      {
+        "feature": "heure_sin",
+        "importance": 0.00254
+      },
+      {
+        "feature": "is_rush_hour",
+        "importance": 0.00217
+      },
+      {
+        "feature": "mois_cos",
+        "importance": 0.00049
+      },
+      {
+        "feature": "mois",
+        "importance": 0.00043
+      },
+      {
+        "feature": "mois_sin",
+        "importance": 0.00042
+      }
+    ]
+  },
+  "severity": {
+    "selected_model": "Gradient Boosting",
+    "features": [
+      "heure",
+      "jour_semaine",
+      "mois",
+      "vma",
+      "dep_code",
+      "lum",
+      "atm",
+      "catr",
+      "agg",
+      "int_type"
+    ],
+    "benchmarks": [
+      {
+        "model": "Logistic Regression",
+        "roc_auc": 0.7724,
+        "pr_auc": 0.6458,
+        "brier_score": 0.1815,
+        "log_loss": 0.5421
+      },
+      {
+        "model": "Random Forest",
+        "roc_auc": 0.7594,
+        "pr_auc": 0.6302,
+        "brier_score": 0.1881,
+        "log_loss": 0.5591
+      },
+      {
+        "model": "Gradient Boosting",
+        "roc_auc": 0.7787,
+        "pr_auc": 0.6513,
+        "brier_score": 0.1792,
+        "log_loss": 0.5364
+      }
+    ],
+    "feature_importance": [
+      {
+        "feature": "dep_code",
+        "importance": 0.10602
+      },
+      {
+        "feature": "catr",
+        "importance": 0.05222
+      },
+      {
+        "feature": "vma",
+        "importance": 0.01782
+      },
+      {
+        "feature": "agg",
+        "importance": 0.01743
+      },
+      {
+        "feature": "int_type",
+        "importance": 0.00284
+      },
+      {
+        "feature": "atm",
+        "importance": 0.0018
+      },
+      {
+        "feature": "lum",
+        "importance": 0.00177
+      },
+      {
+        "feature": "heure",
+        "importance": 0.00123
+      },
+      {
+        "feature": "jour_semaine",
+        "importance": 0.00049
+      },
+      {
+        "feature": "mois",
+        "importance": 0.0
+      }
+    ]
+  }
+}

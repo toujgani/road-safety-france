@@ -1,0 +1,13 @@
+node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tmp
+.DS_Store
+
+.venv/
+.venv-road-safety*/
+*.sqlite-shm
+*.sqlite-wal
+*.tsbuildinfo

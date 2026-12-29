@@ -1,0 +1,141 @@
+ROAD SAFETY FRANCE · V3
+Guide pour Mac avec puce Apple Silicon · macOS 12 ou plus récent
+
+DÉMARRAGE RAPIDE
+
+1. Dans le Finder, décompresse Road-Safety-France-V3.zip si Safari ne l’a pas déjà fait.
+   Conserve le ZIP comme sauvegarde. Garde le nouveau dossier séparé de ton projet
+   d’origine. Tu peux le déplacer avant le premier lancement.
+
+2. Ouvre Terminal avec ⌘ + Espace, tape Terminal, puis appuie sur Entrée.
+   Vérifie si Python 3.12 est disponible en saisissant cette commande.
+
+   python3.12 --version
+
+   Si tu vois Python 3.12.x, passe à l’étape 3. Une autre version de Python déjà
+   installée peut rester sur ton Mac.
+
+   Si tu utilises Homebrew, installe Python 3.12 avec cette commande.
+
+   brew install python@3.12
+
+   Sans Homebrew, ouvre la page officielle de Python.
+
+   https://www.python.org/downloads/release/python-31210/
+
+   Dans Files, choisis « macOS 64-bit universal2 installer ». Installe le paquet,
+   puis ouvre Applications > Python 3.12 > Install Certificates.command.
+   Ferme et rouvre Terminal. Utilise Terminal en mode natif, sans Rosetta.
+
+3. Si le dossier est dans Téléchargements, copie cette ligne dans Terminal.
+
+   bash "$HOME/Downloads/Road-Safety-France-V3/Lancer.command"
+
+   Si tu as déplacé ou renommé le dossier, tape bash puis une espace, fais glisser
+   le fichier Lancer.command du Finder vers Terminal et appuie sur Entrée.
+
+   Le premier démarrage nécessite Internet. Le lanceur installe les bibliothèques
+   dans un dossier isolé nommé .venv-road-safety, puis démarre le serveur sur ton Mac.
+   L’interface React est déjà compilée. Ni Node.js ni Docker ne sont requis pour la consulter.
+   Tu n’as besoin d’aucun mot de passe de base de données et d’aucune clé API.
+
+4. Laisse Terminal ouvert. Le navigateur doit afficher le tableau de bord.
+   Si besoin, copie dans ton navigateur l’adresse indiquée dans Terminal.
+   Par défaut, c’est http://127.0.0.1:8000/
+   Si le port 8000 est occupé, le lanceur choisit un autre port disponible.
+   Ouvre toujours l’adresse affichée, jamais le fichier index.html directement.
+
+5. Pour arrêter, reviens dans Terminal et appuie sur Ctrl + C (touche Control).
+   Pour recommencer, réutilise la commande de l’étape 3. Les bibliothèques installées
+   sont réutilisées tant que les fichiers de dépendances restent inchangés.
+
+LANGUES ET RAPPORTS
+
+• Le sélecteur FR, EN ou AR en haut de l’écran change la langue de l’interface.
+  Le navigateur mémorise ce choix. En arabe, les menus se lisent de droite à gauche.
+  Les noms officiels des communes et des départements restent en français.
+• Dans Rapports et exports, choisis la période et les filtres de la barre du haut.
+  Vérifie les quatre totaux, puis sélectionne la langue du rapport. Tu peux générer
+  un rapport en arabe tout en gardant l’interface en français.
+• Le bouton Aperçu affiche les trois pages du PDF sous les boutons. Télécharger PDF
+  enregistre le bilan. La carte nationale montre la métropole, Corse comprise.
+  Pour un territoire ultramarin, sélectionne le département avant l’export.
+• Télécharger XLSX crée huit feuilles avec les enregistrements de la sélection.
+  Le graphique et les formules sont modifiables dans Excel. Les tableaux détaillés
+  se relient par ID accident. Les périodes et les départements présentent une
+  synthèse au moment de l’export. Relance un export pour actualiser les données.
+• Les exports reprennent les filtres globaux. Le zoom et l’heure de l’animation,
+  la recherche libre et les menus locaux du registre ne modifient pas le rapport.
+  Les scores des modèles proviennent de la validation nationale de 2024.
+• Après installation, les exports PDF et Excel fonctionnent en local. Les fichiers
+  CSV et JSON conservent les noms de champs techniques. La génération du classeur
+  national peut prendre quelques secondes. Retrouve le fichier dans les
+  téléchargements du navigateur.
+
+PREMIÈRE VISITE
+
+• Vue d’ensemble affiche 54 402 accidents en 2024 lorsque les filtres sont réinitialisés.
+  Clique sur Départements pour choisir un département, ou utilise Filtres.
+  Le bouton Exporter ouvre la page Rapports et exports.
+• Ouvre Carte thermique et GPS et clique sur ▶ pour parcourir les 24 heures de la journée.
+  Chaque heure regroupe les accidents de la période choisie. Clique sur une barre
+  pour sélectionner une heure ou sur Toute la journée pour revenir à la vue d’ensemble.
+  Le compteur en haut de la carte indique les accidents visibles à l’écran. Utilise le menu
+  France pour choisir un département, y compris en outre-mer.
+• Rayon règle le rayon de diffusion. À zoom et rayon identiques, les couleurs
+  sont comparables entre les heures. Les zones rouges concentrent davantage
+  d’accidents enregistrés. La carte ne mesure pas le risque par trajet.
+  Sur 54 402 accidents, 54 399 ont des coordonnées utilisables.
+• Recherche une commune avec ⌘ + K. Dans Registre des accidents, utilise Consulter pour
+  consulter les véhicules et les usagers associés à chaque accident.
+• Prévision du risque utilise les modèles déjà entraînés. Les résultats sont des estimations.
+  Simulation rejoue les données historiques de 2024.
+• La carte thermique fonctionne hors ligne après installation. Le fond détaillé
+  Rues (OpenStreetMap) requiert Internet. Les calculs et les
+  données BAAC restent sur ton Mac.
+
+CONSERVER LES DONNÉES
+
+La V3 contient la base fournie à l’origine. Elle n’importe pas automatiquement
+les changements effectués sur ton Mac depuis l’envoi des fichiers. Conserve
+ton ancien dossier et sa sauvegarde si tu y as ajouté des données.
+
+La base base_final_clean.sqlite est prête à l’emploi. Les prédictions peuvent ajouter
+des entrées à son historique. La commande de démarrage ne reconstruit pas la base.
+Le bouton Relancer le traitement ETL de Gestion des données reconstruit la base depuis le CSV
+et peut effacer l’historique local. Il est inutile pour lancer le projet.
+Pour une sauvegarde, arrête d’abord le serveur et duplique tout le dossier du projet.
+Garde aussi le ZIP initial. Le CSV d’origine est base_finale.csv et sa copie est
+data/raw/base_finale_backup.csv.
+
+DÉPANNAGE
+
+• Si le fichier est introuvable, utilise la méthode du glisser-déposer de l’étape 3.
+• Si une erreur SSL survient avec Python installé via python.org, exécute
+  Install Certificates.command dans Applications > Python 3.12, puis réessaie.
+• Si Terminal affiche x86_64 avec la commande uname -m sur ton Mac Apple Silicon,
+  ferme Terminal et désactive « Ouvrir avec Rosetta » dans ses informations Finder
+  si cette option est proposée. Relance Terminal et vérifie que uname -m indique arm64.
+• Si tu changes de Python, d’architecture ou de dossier, arrête le serveur. Dans le
+  Finder, affiche les éléments masqués avec ⌘ + Maj + point. Renomme uniquement le
+  dossier .venv-road-safety en .venv-road-safety-ancien, puis relance l’étape 3.
+  Cela recrée les dépendances sans toucher à la base.
+• Pour vérifier le serveur, ajoute api/health à l’adresse du tableau de bord.
+  Tu dois obtenir le statut « ok ».
+
+MODIFIER LE PROJET (FACULTATIF)
+
+Le code Python est dans backend, les modèles dans ml/artifacts, les données et
+rapports dans data, et les tests dans tests. Les deux rapports techniques au format
+Markdown se trouvent à la racine. Consulte README.md pour les options Docker.
+
+Les sources React et TypeScript sont dans frontend/src. Pour les modifier, installe
+Node.js 22 pour Apple Silicon. Depuis la racine du projet, dans un second Terminal,
+exécute ces commandes une par une.
+
+   cd frontend
+   npm ci
+   npm run build
+
+Rafraîchis ensuite le tableau de bord. Pour développer avec rechargement automatique,
+lance npm run dev dans frontend quand le serveur Python écoute sur le port 8000.
